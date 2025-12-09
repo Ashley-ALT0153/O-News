@@ -1,0 +1,276 @@
+:root
+{
+    --color-article-link:#007bff;
+    --color-article-link-hover: #0056b3; /*hover signifie survoler, c'est la couleur qui apparaît quand le curseur de la souris survole le lien. #chipote*/
+    --color-header-bg:#f9f9f9;
+    --color-article-border: #eaeaea;
+    --color-work: #0766f0;
+    --color-team: #dc5e53;
+    --color-news: #98dc62;
+    --color-contact: #4cced3;
+    --padding: 2rem;
+    --text-halo: 0 0 5px black;
+}
+body
+{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container
+{
+    display: flex;
+    height: 100vh;
+}
+main
+.main-header
+{
+    width: 50%; /*largeur de la content-box du header.*/
+}
+.main-header
+{
+    background-image: url(../images/nicole.jpg);
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+}
+#home
+.main-header
+{
+    background-position: center; /*centre Nicole*/
+    background-size: cover; /*Nicole couvre tout le conteneur*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--color-header-bg);
+}
+.main-header__title
+{
+    text-transform: uppercase;
+    width: 250px; /* On limite la content-box du titre à 250px*/
+    display: flex;
+    font-size: 1.5rem;
+    margin-top: 0;
+    font-weight: bold;
+    padding-top: var(--padding);
+}
+.main-header__title-image
+{
+    height: 3rem; /* On limite la hauteur de la content-box à 3rem*/ 
+    padding-right: 0.5rem;
+    display: inline;
+    align-self: flex-start;
+}
+.hero
+{
+    text-align: right;
+    background-color: rgba(255, 255, 255, 0.15); /*le dernier paramètre règle la transparence*/
+    padding: 1rem;
+    padding-left: 5rem;
+    padding-right: 1rem;
+    span
+    {
+        font-size: small;
+        font-weight: normal;
+        font-style: italic;
+
+    }
+    .hero-content
+    {
+        font-size: small;
+        font-weight: normal;
+        line-height: 17px; /*mettre de l'espace entre les lignes de texte*/
+    }
+    .hero-title
+    {
+        font-size: large;
+        font-weight: bold;
+        padding-bottom: 0.7rem;
+    }
+}
+.main-header__nav
+{
+    text-align: right;
+    .main-header__nav-item
+    {
+        text-decoration: none;
+        color: var(--color-header-bg);
+        /*padding-right: 1rem;*/
+    }
+}
+main
+{
+    background-color: var(--color-article-border);
+    overflow: scroll;
+    width: 100%;
+    padding: 0;
+    .main-title
+    {
+        padding: 1.5rem;
+        padding-right: 0;
+        font-size: x-large;
+        font-weight: bold;
+    }
+    .articles
+    {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+    .article-resume
+    {
+        background-color: var(--color-header-bg);
+        border: 1px solid var(--color-article-border);
+        padding: var(--padding);
+        width: 40%;
+        display: inline;
+    }
+    .tag--news
+    {
+        background-color: var(--color-news);
+        color: var(--color-header-bg);
+        text-transform: uppercase;
+        font-size: smaller;
+        font-weight: bold;
+        padding: 0.4rem;
+        border-radius: 4px;
+        margin-bottom: 2rem;
+    }
+    .tag--team
+    {
+        background-color: var(--color-team);
+        color: var(--color-header-bg);
+        text-transform: uppercase;
+        font-size: smaller;
+        font-weight: bold;
+        padding: 0.4rem;
+        border-radius: 4px;
+        margin-bottom: 2rem;
+    }
+    .tag--work
+    {
+        background-color: var(--color-work);
+        color: var(--color-header-bg);
+        text-transform: uppercase;
+        font-size: smaller;
+        font-weight: bold;
+        padding: 0.4rem;
+        border-radius: 4px;
+        margin-bottom: 2rem;
+    }
+    .article-resume__title
+    {
+        font-size: x-large;
+        font-weight: bold;
+        padding: 2rem 0 2rem 0;
+    }
+    .article-resume__content
+    {
+        width: 250px;
+        line-height: 22px;
+        padding-bottom: 1rem;
+        font-size: 0.9rem;
+    }
+    .article-resume__link
+    {
+        color: var(--color-article-link);
+    }
+    .article-resume__link:hover
+    {
+        color: var(--color-article-link-hover);
+    }
+}
+.article-info
+{
+    padding-bottom: 1rem;
+    .article-info__author-avatar
+    {
+        width: 25px;
+        vertical-align: middle; /* l'image s'est alignée au milieu de sa content-box*/
+        padding-right: 0.5rem;
+    }
+    .article-info__author
+    {
+        font-weight: bold;
+        font-size: smaller;
+        vertical-align: center; /* on aligne le texte par rapport à l'image, pour avoir un centrage parfait #pinaillage*/
+    }
+    .article-info__date
+    {
+        font-weight: normal;
+        font-size: smaller;
+        vertical-align: center;
+        color: grey;
+    }
+}
+.contact-header
+{
+    background-image: url(../images/gabriel.jpg);
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+}
+#contact
+.contact-header
+{
+    background-position: center; /*centre Nicole*/
+    background-size: cover; /*Nicole couvre tout le conteneur*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--color-header-bg);
+}
+main
+{
+    background-color: var(--color-header-bg);
+}
+.main-title
+{
+    background-color: var(--color-article-border);
+}
+.contact-form
+{
+    background-color: var(--color-header-bg);
+    padding: var(--padding);
+    margin: 1.5rem;
+    border: 1px solid var(--color-article-border);
+
+    fieldset
+    {
+        border-left: 1px solid var(--color-contact);
+        padding-left: 0.5rem;
+        margin-bottom: 1.5rem;
+    }
+    legend
+    {
+        padding-bottom: 0.5rem;
+    }
+    .field
+    {
+        font-size: small;
+        margin-bottom: 0.5rem;
+        label:first-child
+        {
+            display: inline-block;
+            width: 200px;
+        }
+    }
+    input:not([type="checkbox"], [type="radio"], [type="file"]),
+    select,
+    textarea
+    {
+        width:calc(100% - 230px);/*bien laisser les espaces pour que le calcul soit pris en compte*/
+        border:none;
+        background-color: var(--color-article-border);
+        border-bottom: 1px solid var(--color-contact);
+        padding:0.5rem;
+    }
+}
+button
+{
+    background-color: var(--color-contact);
+    color: var(--color-article-border);
+    padding: 0.2rem;
+    border-color: var(--color-contact);
+    border-radius: 4px;
+    font-weight: bold;
+}
